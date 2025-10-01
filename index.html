@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт компании</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <div class="section-header">
+            <h1>Руководство компании</h1>
+        </div>
+        
+        <div class="team-cards">
+            <div class="card">
+                <div class="photo">
+                    <img src="photo.jpg" alt="Никита Лопатов">
+                    <div class="experience">Стаж 20 лет</div>
+                </div>
+                <div class="name">Никита Лопатов</div>
+                <div class="position">Руководитель компании</div>
+            </div>
+
+            <div class="card">
+                <div class="photo">
+                    <img src="photo.jpg" alt="Никита Лопатов">
+                    <div class="experience">Стаж 20 лет</div>
+                </div>
+                <div class="name">Никита Лопатов</div>
+                <div class="position">Руководитель компании</div>
+            </div>
+
+            <div class="card">
+                <div class="photo">
+                    <img src="photo.jpg" alt="Никита Лопатов">
+                    <div class="experience">Стаж 20 лет</div>
+                </div>
+                <div class="name">Никита Лопатов</div>
+                <div class="position">Руководитель компании</div>
+            </div>
+
+            <div class="card">
+                <div class="photo">
+                    <img src="photo.jpg" alt="Никита Лопатов">
+                    <div class="experience">Стаж 20 лет</div>
+                </div>
+                <div class="name">Никита Лопатов</div>
+                <div class="position">Руководитель компании</div>
+            </div>
+
+            <div class="card">
+                <div class="photo">
+                    <img src="photo.jpg" alt="Никита Лопатов">
+                    <div class="experience">Стаж 20 лет</div>
+                </div>
+                <div class="name">Никита Лопатов</div>
+                <div class="position">Руководитель компании</div>
+            </div>
+        </div>
+        <div class="pagination">
+            <span class="pagination-arrow disabled">←</span>
+            <a href="index.html" class="pagination-arrow">→</a>
+        </div>
+        
+
+        <div class="section-header">
+            <h1>Отвечаем на частые вопросы</h1>
+        </div>
+        
+        <div class="content">
+            <div class="faq-section">
+                <div class="faq-item">
+                    <div class="question">
+                        <span>В чем разница между «под ключ» и «под черновую отделку»?</span>
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="answer">
+                        <p> «Под ключ» означает, что все работы, включая финишную отделку и установку систем, выполнены и готовы к использованию. «Под черновую отделку» обычно означает, что основное строительство завершено, но внутренняя отделка, такая как покраска, установка полов и сантехника, ещё не выполнены.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="question">
+                        <span>Сколько времени может занять строительство дома под ключ?</span>
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="answer">
+                        <p>От 4 до 12 месяцев в зависимости от сложности проекта и площади дома.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="question">
+                        <span>Преимущества строительства домов под ключ</span>
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="answer">
+                        <p>Единый подрядчик, фиксированная цена, гарантия на все работы, экономия времени.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="question">
+                        <span>Что значит «строительство домов под ключ»?</span>
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="answer">
+                        <p>Полный цикл работ: от проекта до отделки с готовностью к проживанию.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="question">
+                        <span>Последствия неправильной организации дренажной системы</span>
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="answer">
+                        <p>Подтопление фундамента, разрушение конструкций, плесень и повышенная влажность.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="photo-section">
+                <img src="photo2.jpg" alt="Фото">
+            </div>
+        </div>
+            <div class="all-questions">
+                <button class="all-questions-button" onclick="window.location.href='index.html'">
+                    Все вопросы
+                </button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.question');
+                
+                question.addEventListener('click', function() {
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+                    
+                    item.classList.toggle('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
