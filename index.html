@@ -1,68 +1,100 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Сайт компании</title>
-    <link rel="stylesheet" href="index.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сайт компании</title>
+<link rel="stylesheet" href="index.css">
 </head>
 <body>
     <div class="container">
         <div class="section-header">
             <h1>Руководство компании</h1>
         </div>
-        
-        <div class="team-cards">
-            <div class="card">
-                <div class="photo">
-                    <img src="photo.jpg" alt="Никита Лопатов">
-                    <div class="experience">Стаж 20 лет</div>
+        <div class="team-cards-wrapper">
+            <div class="team-cards" id="teamSlider">
+                <div class="card">
+                    <div class="photo">
+                        <img src="photo.jpg" alt="Никита Лопатов">
+                        <div class="experience">Стаж 20 лет</div>
+                    </div>
+                    <div class="name">Никита Лопатов</div>
+                    <div class="position">Руководитель компании</div>
                 </div>
-                <div class="name">Никита Лопатов</div>
-                <div class="position">Руководитель компании</div>
-            </div>
 
-            <div class="card">
-                <div class="photo">
-                    <img src="photo.jpg" alt="Никита Лопатов">
-                    <div class="experience">Стаж 20 лет</div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="photo.jpg" alt="Никита Лопатов">
+                        <div class="experience">Стаж 20 лет</div>
+                    </div>
+                    <div class="name">Никита Лопатов</div>
+                    <div class="position">Руководитель компании</div>
                 </div>
-                <div class="name">Никита Лопатов</div>
-                <div class="position">Руководитель компании</div>
-            </div>
 
-            <div class="card">
-                <div class="photo">
-                    <img src="photo.jpg" alt="Никита Лопатов">
-                    <div class="experience">Стаж 20 лет</div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="photo.jpg" alt="Никита Лопатов">
+                        <div class="experience">Стаж 20 лет</div>
+                    </div>
+                    <div class="name">Никита Лопатов</div>
+                    <div class="position">Руководитель компании</div>
                 </div>
-                <div class="name">Никита Лопатов</div>
-                <div class="position">Руководитель компании</div>
-            </div>
 
-            <div class="card">
-                <div class="photo">
-                    <img src="photo.jpg" alt="Никита Лопатов">
-                    <div class="experience">Стаж 20 лет</div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="photo.jpg" alt="Никита Лопатов">
+                        <div class="experience">Стаж 20 лет</div>
+                    </div>
+                    <div class="name">Никита Лопатов</div>
+                    <div class="position">Руководитель компании</div>
                 </div>
-                <div class="name">Никита Лопатов</div>
-                <div class="position">Руководитель компании</div>
-            </div>
 
-            <div class="card">
-                <div class="photo">
-                    <img src="photo.jpg" alt="Никита Лопатов">
-                    <div class="experience">Стаж 20 лет</div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="photo.jpg" alt="Никита Лопатов">
+                        <div class="experience">Стаж 20 лет</div>
+                    </div>
+                    <div class="name">Никита Лопатов</div>
+                    <div class="position">Руководитель компании</div>
                 </div>
-                <div class="name">Никита Лопатов</div>
-                <div class="position">Руководитель компании</div>
+
+                <div class="card">
+                    <div class="photo">
+                        <img src="photo.jpg" alt="Никита Лопатов">
+                        <div class="experience">Стаж 20 лет</div>
+                    </div>
+                    <div class="name">Никита Лопатов</div>
+                    <div class="position">Руководитель компании</div>
+                </div>
+
+                <div class="card">
+                    <div class="photo">
+                        <img src="photo.jpg" alt="Никита Лопатов">
+                        <div class="experience">Стаж 20 лет</div>
+                    </div>
+                    <div class="name">Никита Лопатов</div>
+                    <div class="position">Руководитель компании</div>
+                </div>
+
+                <div class="card">
+                    <div class="photo">
+                        <img src="photo.jpg" alt="Никита Лопатов">
+                        <div class="experience">Стаж 20 лет</div>
+                    </div>
+                    <div class="name">Никита Лопатов</div>
+                    <div class="position">Руководитель компании</div>
+                </div>
             </div>
         </div>
+        
         <div class="pagination">
-            <span class="pagination-arrow disabled">←</span>
-            <a href="index.html" class="pagination-arrow">→</a>
+            <div class="pagination-arrows">
+                <span class="pagination-arrow disabled" id="prevBtn">←</span>
+                <span class="pagination-arrow" id="nextBtn">→</span>
+            </div>
+            <div class="pagination-dots" id="paginationDots">
+            </div>
         </div>
-        
 
         <div class="section-header">
             <h1>Отвечаем на частые вопросы</h1>
@@ -72,11 +104,11 @@
             <div class="faq-section">
                 <div class="faq-item">
                     <div class="question">
-                        <span>В чем разница между «под ключ» и «под черновую отделку»?</span>
+                        <span>В чем разница между «под ключ» и «под черновую отделку»?</span>
                         <span class="arrow">▼</span>
                     </div>
                     <div class="answer">
-                        <p> «Под ключ» означает, что все работы, включая финишную отделку и установку систем, выполнены и готовы к использованию. «Под черновую отделку» обычно означает, что основное строительство завершено, но внутренняя отделка, такая как покраска, установка полов и сантехника, ещё не выполнены.</p>
+                        <p> «Под ключ» означает, что все работы, включая финишную отделку и установку систем, выполнены и готовы к использованию. «Под черновую отделку» обычно означает, что основное строительство завершено, но внутренняя отделка, такая как покраска, установка полов и сантехника, ещё не выполнены.</p>
                     </div>
                 </div>
 
@@ -102,7 +134,7 @@
 
                 <div class="faq-item">
                     <div class="question">
-                        <span>Что значит «строительство домов под ключ»?</span>
+                        <span>Что значит «строительство домов под ключ»?</span>
                         <span class="arrow">▼</span>
                     </div>
                     <div class="answer">
@@ -125,10 +157,11 @@
                 <img src="photo2.jpg" alt="Фото">
             </div>
         </div>
-            <div class="all-questions">
-                <button class="all-questions-button" onclick="window.location.href='index.html'">
-                    Все вопросы
-                </button>
+        
+        <div class="all-questions">
+            <button class="all-questions-button" onclick="window.location.href='index.html'">
+                Все вопросы
+            </button>
         </div>
     </div>
 
@@ -148,6 +181,64 @@
                     
                     item.classList.toggle('active');
                 });
+            });
+            
+            const slider = document.getElementById('teamSlider');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const paginationDots = document.getElementById('paginationDots');
+            
+            let currentPage = 1;
+            const cardsPerPage = 3;
+            const cards = document.querySelectorAll('.card');
+            const totalPages = Math.ceil(cards.length / cardsPerPage);
+            
+            function createPaginationDots() {
+                paginationDots.innerHTML = '';
+                for (let i = 1; i <= totalPages; i++) {
+                    const dot = document.createElement('div');
+                    dot.className = `pagination-dot ${i === 1 ? 'active' : ''}`;
+                    dot.dataset.page = i;
+                    dot.addEventListener('click', function() {
+                        currentPage = parseInt(this.dataset.page);
+                        updateSlider();
+                    });
+                    paginationDots.appendChild(dot);
+                }
+            }
+            
+            function updateSlider() {
+                const cardWidth = document.querySelector('.card').offsetWidth + 20; 
+                const translateX = -(currentPage - 1) * cardsPerPage * cardWidth;
+                slider.style.transform = `translateX(${translateX}px)`;
+                
+                document.querySelectorAll('.pagination-dot').forEach((dot, index) => {
+                    dot.classList.toggle('active', index + 1 === currentPage);
+                });
+                
+                prevBtn.classList.toggle('disabled', currentPage === 1);
+                nextBtn.classList.toggle('disabled', currentPage === totalPages);
+            }
+            
+            prevBtn.addEventListener('click', function() {
+                if (currentPage > 1) {
+                    currentPage--;
+                    updateSlider();
+                }
+            });
+            
+            nextBtn.addEventListener('click', function() {
+                if (currentPage < totalPages) {
+                    currentPage++;
+                    updateSlider();
+                }
+            });
+            
+            createPaginationDots();
+            updateSlider();
+            
+            window.addEventListener('resize', function() {
+                updateSlider();
             });
         });
     </script>
